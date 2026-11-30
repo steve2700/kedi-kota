@@ -2,10 +2,10 @@ export interface Kota { id: string; name: string; price: number; ingredients: st
 export interface Side { id: string; name: string; price: number; group: string }
 
 export const KOTAS: Kota[] = [
-  { id: "kota-1", name: "Budget Bliss", tag: "Kota 1", price: 35, ingredients: ["chips", "chicken patty", "cheese", "tomato", "cucumber", "red onion", "atchaar", "lettuce"] },
-  { id: "kota-2", name: "Street Boss", tag: "Kota 2", price: 65, ingredients: ["chips", "polony", "Russian", "egg", "cheese", "chicken patty", "tomato", "cucumber", "red onion", "atchaar", "lettuce"] },
-  { id: "kota-3", name: "Mega Munch", tag: "Kota 3", price: 80, ingredients: ["chips", "vienna", "chicken patty", "egg", "cheese", "tomato", "cucumber", "red onion", "atchaar", "lettuce"] },
-  { id: "kota-4", name: "Royal Beast", tag: "Kota 4", price: 110, ingredients: ["chips", "polony", "egg", "cheese", "Russian", "chicken patty", "boneless chicken rib", "vienna", "tomato", "cucumber", "red onion", "atchaar", "lettuce"] },
+  { id: "kota-1", name: "Budget Bliss", tag: "Kota 1", price: 35, ingredients: ["chips", "chicken patty", "cheese", "tomato", "cucumber", "red onion", "atchaar"] },
+  { id: "kota-2", name: "Street Boss", tag: "Kota 2", price: 65, ingredients: ["chips", "Russian", "egg", "cheese", "chicken patty", "tomato", "cucumber", "red onion", "atchaar", "lettuce"] },
+  { id: "kota-3", name: "Mega Munch", tag: "Kota 3", price: 80, ingredients: ["chips", "chicken rib", "Russian", "egg", "chicken patty", "cheese", "tomato", "cucumber", "red onion", "atchaar"] },
+  { id: "kota-4", name: "Royal Beast", tag: "Kota 4", price: 110, ingredients: ["chips", "polony", "egg", "cheese", "Russian", "chicken patty", "chicken rib", "vienna", "tomato", "cucumber", "red onion", "atchaar"] },
 ]
 /** "Kota 1: Budget Bliss", used in the cart, WhatsApp message and price lists. */
 export const kotaLabel = (k: Kota) => (k.tag ? `${k.tag}: ${k.name}` : k.name)
@@ -30,7 +30,7 @@ export const MEAT_SIDES: Side[] = [
   { id: "meat-mogodu", name: "Mogodu", price: 65, group: "Meat sides" },
   { id: "meat-trotters", name: "Trotters", price: 65, group: "Meat sides" },
   { id: "meat-hlogo", name: "Hlogo", price: 65, group: "Meat sides" },
-  { id: "meat-mogodu-hlogo", name: "Mogodu and hlogo mix", price: 65, group: "Meat sides" },
+  { id: "meat-mogodu-hlogo", name: "Mogodu and hlogo mix", price: 85, group: "Meat sides" },
   { id: "meat-chicken-malana", name: "Chicken malana", price: 40, group: "Meat sides" },
 ]
 export const VEG_SIDES: Side[] = [
@@ -44,7 +44,7 @@ export const EXTRAS: Side[] = [
   { id: "extra-egg", name: "Egg", price: 5, group: "Extras" },
   { id: "extra-chicken-patty", name: "Chicken patty", price: 10, group: "Extras" },
   { id: "extra-vienna", name: "Vienna", price: 5, group: "Extras" },
-  { id: "extra-cheese", name: "Cheese", price: 5, group: "Extras" },
+  { id: "extra-cheese", name: "Cheese", price: 3, group: "Extras" },
   { id: "extra-chicken-rib", name: "Chicken rib", price: 10, group: "Extras" },
 ]
 export const DRINK_SIZE = "400ml"

@@ -13,7 +13,7 @@ const items = [
   { q: "Do you deliver, and where?", a: `We serve Kempton Park and the areas around it: ${DELIVERY.zones.join(", ")}. We confirm delivery with you on WhatsApp, or you can order on Uber Eats.` },
   { q: "Can I collect my order?", a: `Yes. Collect from ${ADDRESS_LINE}. ${SITE.hours}.` },
   { q: "Do you sell pap meals?", a: "Yes. We have pap with hardbody chicken, mogodu, hlogo, a mogodu and hlogo mix, or chicken malana. See the menu for prices." },
-  { q: "What kind of onion, patty and ribs do you use?", a: "Our onion is red onion. The patty is a chicken patty, and the rib on Royal Beast is a boneless chicken rib." },
+  { q: "What kind of onion, patty and ribs do you use?", a: "Our onion is red onion. The patty is a chicken patty, and the ribs on Mega Munch and Royal Beast are chicken ribs." },
   { q: "How can I pay?", a: "Cash, EFT, or card using a payment link we send you on WhatsApp." },
   { q: "Can I change what is in my kota?", a: "Yes. On the menu you can leave out any ingredient, and you can add notes at checkout." },
   { q: "I have an allergy. Can you help?", a: "Please tell us on WhatsApp before you order. Our kitchen handles bread, egg, dairy and meat, so we cannot promise an allergen free kota." },
