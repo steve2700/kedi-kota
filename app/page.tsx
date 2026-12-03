@@ -20,6 +20,7 @@ import { SITE, ADDRESS_LINE, MAPS_LINK } from "@/lib/site"
 export const metadata: Metadata = { title: { absolute: "Kedi Kota | Kota in Norkem Park, Kempton Park | Order Online" }, alternates: { canonical: "/" } }
 
 const faqs = [
+  { q: "How much is a kota?", a: "Kotas at Kedi Kota start from R35. Budget Bliss is R35, Street Boss is R65, Mega Munch is R80 and Royal Beast is R110. Pap meals start from R60, and cold drinks are R15." },
   { q: "What is a kota?", a: "A kota, also called a quarter, is a hollowed quarter loaf of bread filled with chips and fillings such as polony, Russian, egg, cheese and sauce. It is a South African street food favourite." },
   { q: "Are you on Uber Eats?", a: "Yes. Kedi Kota is now on Uber Eats, so you can order there too. You can also order on this website and send it on WhatsApp, or collect." },
   { q: "Do you deliver?", a: "We serve Kempton Park and the areas around it, including Norkem Park, Edleen, Van Riebeeck Park, Croydon, Esther Park, Terenure, Chloorkop, Tembisa, Phomolong, Glen Marais, Rhodesfield and Birchleigh North. Order on Uber Eats, or WhatsApp us and we confirm delivery with you." },

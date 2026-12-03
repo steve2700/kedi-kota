@@ -6,7 +6,7 @@ import { CtaBand } from "@/components/cta-band"
 import { kotaPriceList } from "@/lib/menu"
 
 export const metadata: Metadata = {
-  title: "Menu and Prices: Kotas, Chips, Pap Meals and Drinks",
+  title: "Kota Menu and Prices in Kempton Park: Kotas, Pap Meals, Chips",
   description: `Kedi Kota menu and prices: ${kotaPriceList()}, chips, pap meals from R60, meat sides, extras and cold drinks. Order online in Kempton Park.`,
   alternates: { canonical: "/menu" },
 }

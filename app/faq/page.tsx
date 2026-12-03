@@ -7,6 +7,7 @@ import { ADDRESS_LINE, SITE } from "@/lib/site"
 
 export const metadata: Metadata = { title: "Frequently Asked Questions", description: "Answers about Kedi Kota kotas, delivery, collection, payment and how to order in Norkem Park, Kempton Park.", alternates: { canonical: "/faq" } }
 const items = [
+  { q: "How much is a kota?", a: "Kotas at Kedi Kota start from R35. Budget Bliss is R35, Street Boss is R65, Mega Munch is R80 and Royal Beast is R110. Pap meals start from R60, and cold drinks are R15." },
   { q: "What is a kota?", a: "A kota, also called a quarter, is a hollowed quarter loaf of bread filled with chips and fillings such as polony, Russian, egg, cheese and sauce. It is a South African street food favourite." },
   { q: "How do I order?", a: "Pick your kota and sides on the menu, check out and send the order on WhatsApp. We confirm it and get cooking." },
   { q: "Are you on Uber Eats?", a: "Yes. Kedi Kota is now on Uber Eats. You can also order on this website and send it on WhatsApp." },
