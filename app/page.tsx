@@ -3,6 +3,7 @@ import Link from "next/link"
 import { LinkButton, UberEatsButton, WhatsAppButton } from "@/components/buttons"
 import { SocialLinks } from "@/components/social-links"
 import { HeroStage } from "@/components/hero-stage"
+import { QuickOrder } from "@/components/quick-order"
 import { PriceTicker } from "@/components/price-ticker"
 import { PhotoRibbon } from "@/components/photo-ribbon"
 import { KotaBuilder } from "@/components/kota-builder"
@@ -64,6 +65,8 @@ export default function Home() {
           <div className="px-1 sm:px-5 lg:px-0"><HeroStage /></div>
         </div>
       </section>
+
+      <QuickOrder />
 
       <PriceTicker />
 
