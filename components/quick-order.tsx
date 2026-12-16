@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 import { LinkButton, UberEatsButton, WhatsAppButton } from "@/components/buttons"
 import { KOTAS, PAP_MEALS, kotaLabel, money, cap } from "@/lib/menu"
 import { ADDRESS_LINE } from "@/lib/site"
@@ -10,7 +11,7 @@ const PHOTO: Record<string, { file: string; alt: string }> = {
   "kota-4": { file: "kedi-kota-loaded-kota-with-fanta.jpg", alt: "Loaded Kedi Kota kota with a cold Fanta" },
 }
 
-const PAP_PHOTO: Record<string, { file: string; alt: string }> = {
+export const PAP_PHOTO: Record<string, { file: string; alt: string }> = {
   "pap-hardbody": { file: "kedi-kota-pap-hardbody-chicken-coleslaw-morogo.jpg", alt: "Pap with hardbody chicken, coleslaw and morogo" },
   "pap-mogodu": { file: "kedi-kota-pap-mogodu-morogo-beetroot.jpg", alt: "Pap with mogodu, morogo and beetroot" },
   "pap-hlogo": { file: "kedi-kota-pap-slow-cooked-meat-coleslaw-morogo.jpg", alt: "Pap with slow cooked hlogo, coleslaw and morogo" },
@@ -56,7 +57,7 @@ export function QuickOrder() {
         })}
       </div>
       <h3 className="mt-12 font-display text-3xl md:text-4xl">Pap meals</h3>
-      <p className="mt-2 font-bold text-graphite">Hot pap with your choice of veg. Tell us which veg you want when WhatsApp opens.</p>
+      <p className="mt-2 font-bold text-graphite">Hot pap with your choice of veg. Tell us which veg you want when WhatsApp opens. <Link href="/pap-meals" className="underline underline-offset-4">All about our pap meals</Link></p>
       <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-2">
         {PAP_MEALS.map((m) => {
           const p = PAP_PHOTO[m.id]

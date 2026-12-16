@@ -12,7 +12,8 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { MobileBar } from "@/components/mobile-bar"
 import { JsonLd } from "@/components/json-ld"
-import { GOOGLE_ADS_CONVERSION_ID } from "@/lib/analytics"
+import { GoogleTags, GoogleTagsNoscript } from "@/components/google-tags"
+import { ClickTracker } from "@/components/click-tracker"
 import { SITE } from "@/lib/site"
 import { KOTAS, OTHER_SECTIONS, kotaLabel } from "@/lib/menu"
 import { DELIVERY } from "@/lib/delivery"
@@ -68,10 +69,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en-ZA">
       <head>
         <meta name="format-detection" content="telephone=yes" />
-        {GOOGLE_ADS_CONVERSION_ID && (<><script async src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_CONVERSION_ID}`} /><script dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GOOGLE_ADS_CONVERSION_ID}');` }} /></>)}
+        <GoogleTags />
         <JsonLd data={schema} />
       </head>
       <body>
+        <GoogleTagsNoscript />
         <CartProvider>
           <a href="#main" className="skip">Skip to main content</a>
           <Header />
@@ -79,6 +81,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <Footer />
           <MobileBar />
         </CartProvider>
+        <ClickTracker />
         <Analytics />
         <SpeedInsights />
       </body>

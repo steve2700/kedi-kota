@@ -9,7 +9,7 @@ import { DELIVERY } from "@/lib/delivery"
 import { PAYMENTS, buildMessage, type Fulfilment } from "@/lib/order"
 import { ADDRESS_LINE, SITE, WA_LINK } from "@/lib/site"
 import { money } from "@/lib/menu"
-import { trackWhatsAppClick } from "@/lib/analytics"
+import { trackEvent, trackWhatsAppClick } from "@/lib/analytics"
 
 const field = "h-12 w-full rounded-2xl border-4 border-ink bg-white px-4 text-base font-semibold placeholder:text-chrome focus:border-signal focus:outline-none"
 const chip = (on: boolean) => `rounded-full border-4 border-ink px-5 py-2.5 text-base font-extrabold transition active:scale-95 ${on ? "bg-signal text-white" : "bg-white hover:bg-silver"}`
@@ -35,6 +35,7 @@ export function Checkout() {
     event.preventDefault()
     if (!readyToSend) return
     trackWhatsAppClick()
+    trackEvent("order_sent", { value: subtotal, currency: "ZAR", items: lines.reduce((n, l) => n + l.qty, 0), fulfilment })
     window.open(WA_LINK(message), "_blank", "noopener,noreferrer")
   }
 

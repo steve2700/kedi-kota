@@ -49,6 +49,8 @@ export function Footer() {
             <div className="mt-3">
               <Link href="/menu" className={link}>Menu</Link>
               <Link href="/order" className={link}>Your order</Link>
+              <Link href="/pap-meals" className={link}>Pap meals</Link>
+              <Link href="/kota-prices-kempton-park" className={link}>Kota prices</Link>
               <Link href="/gallery" className={link}>Gallery</Link>
               <Link href="/faq" className={link}>FAQs</Link>
               <Link href="/delivery-and-collection" className={link}>Delivery & collection</Link>

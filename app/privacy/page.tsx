@@ -19,7 +19,7 @@ export default function Page() {
         <h2 className={h}>Sharing</h2>
         <p className={p}>We only share information where it is needed to deliver your order or where the law requires it.</p>
         <h2 className={h}>Analytics</h2>
-        <p className={p}>We use privacy friendly analytics to understand how the website is used.</p>
+        <p className={p}>We use Vercel Analytics and Google Analytics to understand how the website is used, for example which pages are viewed and which buttons are tapped. Google Analytics uses cookies and collects anonymous usage information such as device type and pages visited. We do not send your name, phone number, address or order details to Google Analytics.</p>
         <h2 className={h}>Your rights</h2>
         <p className={p}>You can ask to see, correct or delete the personal information we hold about you. Email {SITE.email}.</p>
       </article>
